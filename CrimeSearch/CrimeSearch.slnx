@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CrimeSearch.Business/CrimeSearch.Business.csproj" />
+  <Project Path="CrimeSearch.Tests/CrimeSearch.Tests.csproj" />
+  <Project Path="CrimeSearch/CrimeSearch.csproj" />
+</Solution>
